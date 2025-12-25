@@ -1,0 +1,59 @@
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: stretch;
+    align-items: stretch;
+}
+
+.head{
+    height:20vh;
+    width:100vw;
+    background-color: aqua;
+    color: white;
+    text-align: center;
+}
+
+.content{
+    height:60vh;
+    width:100vw;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: stretch;
+    align-items:center;
+    text-align: center;
+}
+.Left {
+    height:60vh;
+    width:30vw;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+.Main {
+    height:60vh;
+    width:40vw;
+    background-color: green;
+    color: white;
+    text-align: center;
+}
+
+.Right {
+    height:60vh;
+    width:30vw;
+    background-color: yellow;
+    color: white;
+    text-align: center;
+}
+
+.Footer {
+    height:20vh;
+    width:100vw;
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+}

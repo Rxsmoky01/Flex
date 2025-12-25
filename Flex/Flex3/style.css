@@ -1,0 +1,53 @@
+*{
+    font-size: large;
+    font-weight: bolder;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.head {
+    height: 120px;
+    width: 1280px;
+    background-color: #9acd32;
+}
+
+.content {
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.article {
+    height: 380px;
+    width: 770px;
+    background-color: red;
+}
+
+.aside {
+    height: 380px;
+    width: 255px;
+    background-color: #dfd79b;
+}
+
+.nav {
+    height: 380px;
+    width: 255px;
+    background-color: #c8d68a;
+}
+
+.footer {
+    height: 120px;
+    width: 1280px;
+    background-color: #9acd32;
+}

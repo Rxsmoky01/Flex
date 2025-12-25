@@ -1,0 +1,484 @@
+body {
+    background-color: #eeb9b9 ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    font-weight:bolder;
+}
+
+h1 {
+    color: red;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h2 {
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.row1{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.box1 {
+    height: 150px;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px;
+}
+
+.box1div {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.shel1 {
+    height: 40px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.shel2 {
+    height: 40px;
+    width: 60px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.shel3 {
+    height: 40px;
+    width: 50px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.box2 {
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.box2div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.shela {
+    height: 40px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.shelb {
+    height: 60px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.shelc {
+    height: 50px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.box3 {
+    height: 150px;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px;
+}
+
+.box3div {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.box4 {
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.box4div{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.row2 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.box5 {
+    height: 150px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.sheld {
+    height: 40px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.shele {
+    height: 60px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.shelf {
+    height: 50px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.box5 {
+    height: 150px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.box6 {
+    height: 150px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.box7 {
+    height: 150px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.box8 {
+    height: 150px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.shelg {
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.row3 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.cont-col{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.el {
+    width: 30px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.j-start {
+    height: 160px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.j-end {
+    height: 160px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.j-around {
+    height: 160px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.j-cen {
+    height: 160px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.j-bet {
+    height: 160px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.j-even {
+    height: 160px;
+    width: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: stretch;
+    border: 5px solid black ;
+    border-radius: 20%;
+    padding: 5px;
+    margin: 10px; 
+}
+
+.r1 {
+    display: flex;
+}
+
+.x1 {
+    height: 40px;
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.x2 {
+    height: 40px;
+    width: 60px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.x3 {
+    height: 40px;
+    width: 50px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.al-st {
+    height: 160px;
+    width: 180px;
+    border: 5px solid black;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+    align-content: flex-start;   
+    padding: 5px;
+    margin: 10px; 
+}
+
+.al-end {
+    height: 160px;
+    width: 180px;
+    border: 5px solid black;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+    align-content: flex-end;   
+    padding: 5px;
+    margin: 10px; 
+}
+
+.al-bet {
+    height: 160px;
+    width: 180px;
+    border: 5px solid black;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+    align-content: space-between;   
+    padding: 5px;
+    margin: 10px; 
+}
+
+.al-cen {
+    height: 160px;
+    width: 180px;
+    border: 5px solid black;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+    align-content: center;   
+    padding: 5px;
+    margin: 10px; 
+}
+
+.y1 {
+    width: 40px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.y2 {
+    width: 60px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.y3 {
+    width: 50px;
+    background-color: red;
+    margin: 5px;
+    border-radius: 10%;
+}
+
+.al-str {
+    height: 160px;
+    width: 180px;
+    border: 5px solid black;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+    align-content: stretch;   
+    padding: 5px;
+    margin: 10px; 
+}
+
+.al-around {
+    height: 160px;
+    width: 180px;
+    border: 5px solid black;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+    align-content: space-around;   
+    padding: 5px;
+    margin: 10px; 
+}
+
+.line{
+    height: 650px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    background-color: red;
+    border: 5px solid red;
+    border-radius: 5%;
+    padding:0;
+    margin:0;
+}
+
+span {
+    display: flex;
+    justify-content: space-around;
+}
