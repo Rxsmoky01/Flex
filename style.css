@@ -1,0 +1,55 @@
+.head {
+    height:20vh;
+    background-color: blueviolet;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.body {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.h2 {
+    text-align: center;
+}
+
+.first {
+    height: 400px;
+    width: 300px;
+    background-color:skyblue;
+    margin: 50px auto;
+    border-radius: 10%;
+    padding: 10px;
+    line-height: 1;
+    text-align: left;
+    display: flex;
+}
+
+.second {
+    height: 400px;
+    width: 300px;
+    background-color:skyblue;
+    margin: 50px auto;
+    border-radius: 10%;
+    padding: 10px;
+    line-height: 1;
+    text-align: left;
+    display: flex;
+}
+
+.third {
+    height: 400px;
+    width: 300px;
+    background-color:skyblue;
+    margin: 50px auto;
+    border-radius: 10%;
+    padding: 10px;
+    line-height: 1;
+    text-align: left;
+    display: flex;
+}
